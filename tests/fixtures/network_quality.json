@@ -1,0 +1,12 @@
+{
+  "interface_name": "en0",
+  "os_version": "Version 15.7.4 (Build 24G517)",
+  "base_rtt": 18.5,
+  "dl_throughput": 925000000,
+  "ul_throughput": 85000000,
+  "responsiveness": 750.0,
+  "test_endpoint": "edge.example.net",
+  "start_date": "2026-03-13 08:03:09.722",
+  "end_date": "2026-03-13 08:03:27.788"
+}
+
