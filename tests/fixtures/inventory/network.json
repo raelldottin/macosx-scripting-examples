@@ -1,0 +1,28 @@
+{
+  "SPNetworkDataType": [
+    {
+      "_name": "Wi-Fi",
+      "hardware": "AirPort",
+      "interface": "en0",
+      "IPv4": {
+        "Addresses": ["10.10.20.33"]
+      },
+      "Ethernet": {
+        "MAC Address": "00:11:22:33:44:55"
+      },
+      "spnetwork_service_order": 0,
+      "type": "AirPort"
+    },
+    {
+      "_name": "Corporate USB LAN",
+      "hardware": "Ethernet",
+      "interface": "en7",
+      "IPv4": {
+        "ConfigMethod": "DHCP"
+      },
+      "spnetwork_service_order": 1,
+      "type": "Ethernet"
+    }
+  ]
+}
+
